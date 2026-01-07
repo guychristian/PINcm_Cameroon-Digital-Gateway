@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Cameroon Digital Gateway – PINcm | Document sécurisé</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #0a1a2a;
+        margin: 0;
+        padding: 0;
+        color: white;
+        user-select: none;
+    }
+    header {
+        background: linear-gradient(120deg, #003b70, #009688);
+        padding: 40px 20px;
+        text-align: center;
+        color: white;
+    }
+    nav {
+        background: #003b70;
+        padding: 12px;
+        text-align: center;
+    }
+    nav a {
+        color: white;
+        margin: 0 14px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+    section {
+        background: rgba(255,255,255,0.08);
+        padding: 20px;
+        margin-bottom: 16px;
+        border-radius: 10px;
+        backdrop-filter: blur(4px);
+    }
+    h1, h2, h3 { color: #4dd0e1; }
+</style>
+
+<!-- Protection anti-clic droit -->
+<script>document.addEventListener('contextmenu', e => e.preventDefault());</script>
+
+<!-- Protection anti-sélection -->
+<script>document.addEventListener('selectstart', e => e.preventDefault());</script>
+
+<!-- Protection anti-copie -->
+<script>
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('cut', e => e.preventDefault());
+</script>
+
+<!-- Protection anti-raccourcis -->
+<script>
+document.onkeydown = function(e) {
+    if (e.ctrlKey && ["c","u","s","x","p","a"].includes(e.key)) return false;
+    if (e.key === "F12") return false;
+};
+</script>
+
+<!-- Protection anti-inspecteur -->
+<script>
+document.addEventListener("keydown", function(e) {
+    if (e.keyCode === 123) e.preventDefault();
+});
+</script>
+
+<!-- Protection anti-capture d’écran (partielle) -->
+<script>
+setInterval(() => {
+    if(window.outerWidth - window.innerWidth > 200) {
+        document.body.innerHTML = "<h2 style='color:red;text-align:center;margin-top:200px;'>Capture d’écran détectée. Accès bloqué.</h2>";
+    }
+}, 1000);
+</script>
+
+<!-- Watermark invisible -->
+<style>
+body::after {
+    content: "PINcm-Confidentiel";
+    opacity: 0.01;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Cameroon Digital Gateway – PINcm</h1>
+    <p><strong>Plateforme pour l’Innovation Numérique du Cameroun</strong></p>
+</header>
+
+<nav>
+    <a href="#presentation">Présentation</a>
+    <a href="#leadership">Direction & Leadership</a>
+    <a href="#slides">Slides détaillés</a>
+    <a href="#ia2040">Cameroun IA 2040</a>
+</nav>
+
+<div class="container">
+
+<!-- PAGE 1 : PRESENTATION -->
+<section id="presentation">
+    <h2>Résumé exécutif</h2>
+    <p>
+        Le projet Cameroon Digital Gateway – PINcm vise à positionner le Cameroun comme le hub numérique de l’Afrique centrale,
+        grâce à un campus numérique national, un cloud souverain et un écosystème d’innovation.
+    </p>
+</section>
+
+<!-- PAGE 2 : TON RÔLE STRATÉGIQUE -->
+<section id="leadership">
+    <h2>Direction du Projet & Leadership Stratégique</h2>
+
+    <p>
+        La conception stratégique, l’architecture globale et la vision directrice du projet PINcm sont assurées par 
+        <strong>Guy Christian Tchouangue</strong>, 
+        concepteur principal et architecte intellectuel du projet.
+    </p>
+
+    <p>
+        Son rôle dépasse la simple coordination : il agit comme 
+        <strong>architecte stratégique, catalyseur de collaboration et intégrateur des visions publiques et privées</strong>.
+    </p>
+
+    <h3>Compétences clés et valeur ajoutée</h3>
+    <ul>
+        <li><strong>Penseur systémique</strong> capable de relier vision, infrastructures, gouvernance et innovation.</li>
+        <li><strong>Architecte stratégique</strong> maîtrisant la conception de projets nationaux complexes.</li>
+        <li><strong>Expert transversal</strong> en transformation numérique, cybersécurité, innovation et politiques publiques.</li>
+        <li><strong>Facilitateur de collaboration</strong> entre gouvernement, opérateurs, banques, institutions régionales et partenaires technologiques.</li>
+        <li><strong>Vision panafricaine</strong> alignée avec les standards internationaux et les ambitions du Cameroun.</li>
+    </ul>
+
+    <p>
+        Il est le <strong>concepteur du modèle PINcm</strong> et l’<strong>architecte de la dynamique collaborative</strong> 
+        qui unit l’État, les acteurs économiques et les partenaires internationaux.
+    </p>
+</section>
+
+<!-- PAGE 3 : SLIDES DÉTAILLÉS -->
+<section id="slides">
+    <h2>Présentation détaillée des 22 Slides du Projet</h2>
+
+    <ol>
+        <li><strong>Slide 1 – Titre</strong> : Nom du projet, identité visuelle, positionnement stratégique.</li>
+        <li><strong>Slide 2 – Résumé exécutif</strong> : Vision globale, enjeux, objectifs clés.</li>
+        <li><strong>Slide 3 – Contexte</strong> : Situation actuelle du numérique au Cameroun.</li>
+        <li><strong>Slide 4 – Opportunité</strong> : Pourquoi le Cameroun peut devenir un hub régional.</li>
+        <li><strong>Slide 5 – Vision</strong> : Ambition centrale du projet PINcm.</li>
+        <li><strong>Slide 6 – Pilier 1</strong> : Campus Numérique National.</li>
+        <li><strong>Slide 7 – Datacenter</strong> : Architecture, normes, capacités.</li>
+        <li><strong>Slide 8 – Innovation Hub</strong> : Startups, formation, prototypage.</li>
+        <li><strong>Slide 9 – NOC/SOC</strong> : Cybersécurité nationale.</li>
+        <li><strong>Slide 10 – Pilier 2</strong> : Cloud souverain.</li>
+        <li><strong>Slide 11 – Services numériques</strong> : e-gov, e-santé, e-éducation.</li>
+        <li><strong>Slide 12 – Pilier 3</strong> : Innovation & talents.</li>
+        <li><strong>Slide 13 – Gouvernance</strong> : ANHN, structure, rôles.</li>
+        <li><strong>Slide 14 – Comité interministériel</strong> : Coordination politique.</li>
+        <li><strong>Slide 15 – Modèle économique</strong> : Revenus, PPP, durabilité.</li>
+        <li><strong>Slide 16 – Budget</strong> : Estimations financières.</li>
+        <li><strong>Slide 17 – Mise en œuvre</strong> : Phases 1 à 4.</li>
+        <li><strong>Slide 18 – Impacts</strong> : Économie, souveraineté, emploi.</li>
+        <li><strong>Slide 19 – Communication</strong> : Branding, influence.</li>
+        <li><strong>Slide 20 – Conclusion</strong> : Synthèse stratégique.</li>
+        <li><strong>Slide 21 – Appel à l’action</strong> : Décisions attendues.</li>
+        <li><strong>Slide 22 – Contact</strong> : Coordonnées professionnelles.</li>
+    </ol>
+
+    <p>
+        Cette structure permet une lecture claire du concept, du modèle PINcm et de la vision stratégique du projet.
+    </p>
+</section>
+
+<!-- PAGE 4 : IA 2040 -->
+<section id="ia2040">
+    <h2>Alignement avec le Plan Cameroun IA 2040</h2>
+
+    <p>Le projet PINcm est aligné avec les 5 axes stratégiques du Plan Cameroun IA 2040 :</p>
+
+    <ul>
+        <li><strong>Axe 1 :</strong> Infrastructures numériques → Datacenter + Cloud souverain</li>
+        <li><strong>Axe 2 :</strong> Gouvernance & souveraineté → ANHN + SOC national</li>
+        <li><strong>Axe 3 :</strong> Formation & talents → Innovation Hub + programmes IA</li>
+        <li><strong>Axe 4 :</strong> Économie numérique → Startups, services cloud, e-gov</li>
+        <li><strong>Axe 5 :</strong> Diplomatie numérique → Leadership CEMAC & CEEAC</li>
+    </ul>
+
+    <p>
+        PINcm devient ainsi la <strong>colonne vertébrale opérationnelle</strong> du Cameroun numérique de 2040.
+    </p>
+</section>
+
+</div>
+
+</body>
+</html>
